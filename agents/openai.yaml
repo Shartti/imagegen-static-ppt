@@ -1,0 +1,4 @@
+interface:
+  display_name: "Imagegen Static PPT"
+  short_description: "Create polished static PPTX decks from imagegen slides"
+  default_prompt: "Use this skill to create a polished non-editable PPTX from a storyboard by generating full-slide imagegen assets and packaging them into a static widescreen PowerPoint."
